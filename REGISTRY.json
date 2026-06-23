@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-04-25T07:55:03.441Z",
+  "generated_at": "2026-06-23T03:11:25.891Z",
   "version": 1,
-  "count": 6,
+  "count": 7,
   "assets": [
+    {
+      "id": "claude/skill/hermes-tweet",
+      "asset_type": "command",
+      "path": "commands/claude/skills/hermes-tweet.md",
+      "raw_url": "https://raw.githubusercontent.com/chloe-sy-park/dotai/main/commands/claude/skills/hermes-tweet.md",
+      "github_url": "https://github.com/chloe-sy-park/dotai/blob/main/commands/claude/skills/hermes-tweet.md",
+      "ai_tool": "claude",
+      "command_type": "skill",
+      "category": "research",
+      "tags": [
+        "hermes-agent",
+        "x-twitter",
+        "social-listening",
+        "publishing",
+        "automation"
+      ],
+      "title": {
+        "en": "Hermes Tweet X/Twitter Workflow"
+      },
+      "description": {
+        "en": "Guides Hermes Agent X/Twitter research, monitoring, and approval-gated publishing with Hermes Tweet"
+      },
+      "license": "MIT",
+      "author": "kriptoburak",
+      "source_repo": "https://github.com/Xquik-dev/hermes-tweet",
+      "fork_of": null,
+      "created": "2026-06-23T00:00:00.000Z",
+      "size_bytes": 2022
+    },
     {
       "id": "claude/skill/ios-swiftui-reviewer",
       "asset_type": "command",
